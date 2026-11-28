@@ -2,7 +2,7 @@ name: Windows release
 on:
   workflow_dispatch:
   push:
-    branches: [main, release/7.0.5]
+    branches: [main, release/7.0.5, release/7.0.6]
     paths:
       - 'app/**'
       - 'main.js'
